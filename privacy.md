@@ -30,9 +30,9 @@ Backups and spreadsheet exports are files you create yourself. They go only wher
 
 ## Deleting your information
 
-To delete everything you've logged, open BestDays, tap your profile picture, then Settings, and tap Delete all data. This removes your entries from your iPhone and, if iCloud is on, from your iCloud too, so they also go from your other devices. It can't be undone.
+To delete everything you've logged, open BestDays, tap the profile button at the top of the Today screen, then Settings, and tap Delete all data. This removes your entries from your iPhone and, if iCloud is on, from your iCloud too, so they also go from your other devices. It can't be undone.
 
-Deleting the app removes the copy on that iPhone, but not the copy in iCloud. To remove that too, use Delete all data first, or open Settings, tap your name, then iCloud, then Manage Storage, and delete BestDays' data there.
+Deleting the app removes the copy on that iPhone, but not the copy in iCloud. To remove that too, use Delete all data first, or open Settings, tap your name, then iCloud, then Manage Account Storage, and delete BestDays' data there.
 
 ## Apple Health
 

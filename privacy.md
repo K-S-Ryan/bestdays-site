@@ -1,0 +1,66 @@
+---
+title: BestDays Privacy Policy
+---
+
+# BestDays Privacy Policy
+
+Last updated: 9 December 2026
+
+BestDays is a mood journal for iPhone. This policy explains what happens to the information you put into it. The short version: we don't collect any of it.
+
+## Who runs BestDays
+
+BestDays is run by Kyle Ryan, based in the United Kingdom. You can contact me at [BestDaysDevs@outlook.com](mailto:BestDaysDevs@outlook.com).
+
+## No account, no data collected
+
+- BestDays has no account and no sign-in.
+- We don't collect, receive, sell or share any of your information. Nothing you log is sent to us or to anyone else.
+- BestDays has no advertising, no analytics and no tracking.
+
+## Where your information is stored
+
+Everything you log (moods, emotions, activities, people, ratings, notes and other entries) is stored on your iPhone.
+
+If iCloud is turned on for BestDays in your iPhone's settings, your entries are also stored in your own private iCloud account, so they can appear on your other devices. That copy is held by Apple under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). We can't see it or reach it. To stop syncing, open Settings, tap your name, then iCloud, and turn off BestDays.
+
+Sleep (hours slept and sleep quality), steps and any values read from Apple Health are not synced to iCloud, even if you type them in yourself. They stay on the phone where they were entered or read.
+
+Backups and spreadsheet exports are files you create yourself. They go only where you choose to save or send them.
+
+## Apple Health
+
+If you allow it, BestDays reads two kinds of data from Apple Health:
+
+- sleep
+- steps
+
+BestDays only reads this data. It never writes anything to Apple Health. The values are used only to fill in your entries on your iPhone, and they are never used for advertising or shared with anyone. You can stop BestDays reading Health data at any time: open the Health app, tap your picture or initials, then under Privacy tap Apps and choose BestDays.
+
+## Purchases
+
+BestDays Premium is bought through the App Store. Apple handles the payment. We don't receive your name, your payment details or your Apple Account details. The app only checks with Apple whether Premium has been bought on your Apple Account.
+
+## Reminders
+
+Daily reminders are scheduled on your iPhone. No information leaves your phone to send them.
+
+## Not medical advice
+
+BestDays is a wellbeing journal. It isn't a medical device and doesn't give medical advice, diagnosis or treatment. The patterns it shows are what goes with your good days, not what causes them.
+
+BestDays isn't a crisis service. If you're struggling, contact Samaritans on 116 123 (UK) or your local emergency number.
+
+## Children
+
+BestDays doesn't knowingly collect information from anyone, including children, because it doesn't collect information at all.
+
+## Changes to this policy
+
+If this policy changes, the new version will be posted on this page with a new "Last updated" date.
+
+## Contact
+
+Questions about this policy: [BestDaysDevs@outlook.com](mailto:BestDaysDevs@outlook.com)
+
+If you're unhappy with how your information is handled, you can complain to the Information Commissioner's Office (ICO) at [ico.org.uk](https://ico.org.uk).

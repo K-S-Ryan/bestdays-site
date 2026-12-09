@@ -15,8 +15,8 @@ BestDays is run by Kyle Ryan, based in the United Kingdom. You can contact me at
 ## No account, no data collected
 
 - BestDays has no account and no sign-in.
-- We don't collect, receive, sell or share any of your information. Nothing you log is sent to us or to anyone else.
-- BestDays has no advertising, no analytics and no tracking.
+- We don't collect, receive, sell or share any of your personal information. Nothing you log is sent to us or to anyone else.
+- BestDays has no advertising and no tracking, and it doesn't include any third-party analytics.
 
 ## Where your information is stored
 
@@ -36,6 +36,10 @@ If you allow it, BestDays reads two kinds of data from Apple Health:
 - steps
 
 BestDays only reads this data. It never writes anything to Apple Health. The values are used only to fill in your entries on your iPhone, and they are never used for advertising or shared with anyone. You can stop BestDays reading Health data at any time: open the Health app, tap your picture or initials, then under Privacy tap Apps and choose BestDays.
+
+## Information from Apple
+
+If you've chosen to share analytics with app developers in your iPhone's settings (Settings, then Privacy & Security, then Analytics & Improvements), Apple may share anonymous, combined statistics with us, such as how many people installed BestDays and crash reports. This doesn't identify you, and it never includes anything you log in BestDays. You can turn it off at any time in the same place.
 
 ## Purchases
 

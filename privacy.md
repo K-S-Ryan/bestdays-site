@@ -28,6 +28,12 @@ Sleep (hours slept and sleep quality), steps and any values read from Apple Heal
 
 Backups and spreadsheet exports are files you create yourself. They go only where you choose to save or send them.
 
+## Deleting your information
+
+To delete everything you've logged, open BestDays, tap your profile picture, then Settings, and tap Delete all data. This removes your entries from your iPhone and, if iCloud is on, from your iCloud too, so they also go from your other devices. It can't be undone.
+
+Deleting the app removes the copy on that iPhone, but not the copy in iCloud. To remove that too, use Delete all data first, or open Settings, tap your name, then iCloud, then Manage Storage, and delete BestDays' data there.
+
 ## Apple Health
 
 If you allow it, BestDays reads two kinds of data from Apple Health:

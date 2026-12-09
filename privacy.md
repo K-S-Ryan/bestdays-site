@@ -49,14 +49,6 @@ BestDays Premium is bought through the App Store. Apple handles the payment. We 
 
 Daily reminders are scheduled on your iPhone. No information leaves your phone to send them.
 
-## Not medical advice
-
-BestDays is a wellbeing journal. It isn't a medical device and doesn't give medical advice, diagnosis or treatment. The patterns it shows are what goes with your good days, not what causes them.
-
-BestDays isn't a crisis service. If you're struggling, you can talk to Samaritans for free, any time, on 116 123 (UK).
-
-If you or someone else is in immediate danger, call 999 or your local emergency number.
-
 ## Children
 
 BestDays doesn't knowingly collect information from anyone, including children, because it doesn't collect information at all.

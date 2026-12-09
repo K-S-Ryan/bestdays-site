@@ -32,12 +32,4 @@ Subscriptions are managed by Apple. Open the Settings app, tap your name, then S
 
 Deleting BestDays from your iPhone removes everything stored on that phone. If iCloud is on for BestDays, also remove its iCloud data: open Settings, tap your name, then iCloud, then Manage Account Storage (or Storage), and choose BestDays.
 
-## Not medical advice
-
-BestDays is a wellbeing journal. It isn't medical advice or a crisis service.
-
-If you're struggling, you can talk to Samaritans for free, any time, on 116 123 (UK).
-
-If you or someone else is in immediate danger, call 999 or your local emergency number.
-
 [Privacy policy](privacy.html) · [Home](./)

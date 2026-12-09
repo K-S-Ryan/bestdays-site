@@ -1,8 +1,8 @@
 ---
-title: BestDays
+title: Best Days
 ---
 
-# BestDays
+# Best Days
 
 A mood journal for iPhone. Log how each day went in a few seconds, then see what goes with your good days.
 

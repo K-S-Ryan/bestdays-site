@@ -1,8 +1,8 @@
 ---
-title: BestDays Support
+title: Best Days Support
 ---
 
-# BestDays support
+# Best Days support
 
 Found a bug, have a question or an idea for the app? Email [BestDaysDevs@outlook.com](mailto:BestDaysDevs@outlook.com).
 
@@ -12,24 +12,24 @@ It helps to include your iPhone model, your iOS version and what you were doing 
 
 ### My entries aren't showing on my other device
 
-Entries sync through your own iCloud. Check that you're signed in to the same Apple Account on both devices, and that iCloud is turned on for BestDays: open Settings, tap your name, then iCloud. Changes can take a few minutes to arrive.
+Entries sync through your own iCloud. Check that you're signed in to the same Apple Account on both devices, and that iCloud is turned on for Best Days: open Settings, tap your name, then iCloud. Changes can take a few minutes to arrive.
 
 Sleep, steps and values from Apple Health don't sync. They stay on the phone where they were entered or read.
 
 ### Sleep or steps aren't filling in from Apple Health
 
-In BestDays, open Settings and check that "Use sleep from Health" or "Use steps from Health" is on. Then check BestDays is allowed to read that data: open the Health app, tap your picture or initials, then under Privacy tap Apps and choose BestDays.
+In Best Days, open Settings and check that "Use sleep from Health" or "Use steps from Health" is on. Then check Best Days is allowed to read that data: open the Health app, tap your picture or initials, then under Privacy tap Apps and choose Best Days.
 
 ### I bought Premium but it isn't showing
 
-Open Settings in BestDays and tap Restore purchases. Make sure you're signed in with the Apple Account you used to buy it.
+Open Settings in Best Days and tap Restore purchases. Make sure you're signed in with the Apple Account you used to buy it.
 
 ### How do I cancel my subscription?
 
-Subscriptions are managed by Apple. Open the Settings app, tap your name, then Subscriptions, and choose BestDays. Cancel at least 24 hours before the end of the current period. Your entries are never locked or deleted if Premium ends.
+Subscriptions are managed by Apple. Open the Settings app, tap your name, then Subscriptions, and choose Best Days. Cancel at least 24 hours before the end of the current period. Your entries are never locked or deleted if Premium ends.
 
 ### How do I delete my data?
 
-Deleting BestDays from your iPhone removes everything stored on that phone. If iCloud is on for BestDays, also remove its iCloud data: open Settings, tap your name, then iCloud, then Manage Account Storage (or Storage), and choose BestDays.
+Deleting Best Days from your iPhone removes everything stored on that phone. If iCloud is on for Best Days, also remove its iCloud data: open Settings, tap your name, then iCloud, then Manage Account Storage (or Storage), and choose Best Days.
 
 [Privacy policy](privacy.html) · [Home](./)

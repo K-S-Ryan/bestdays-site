@@ -49,7 +49,9 @@ Daily reminders are scheduled on your iPhone. No information leaves your phone t
 
 BestDays is a wellbeing journal. It isn't a medical device and doesn't give medical advice, diagnosis or treatment. The patterns it shows are what goes with your good days, not what causes them.
 
-BestDays isn't a crisis service. If you're struggling, contact Samaritans on 116 123 (UK) or your local emergency number.
+BestDays isn't a crisis service. If you're struggling, you can talk to Samaritans for free, any time, on 116 123 (UK).
+
+If you or someone else is in immediate danger, call 999 or your local emergency number.
 
 ## Children
 

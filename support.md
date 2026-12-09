@@ -34,6 +34,10 @@ Deleting BestDays from your iPhone removes everything stored on that phone. If i
 
 ## Not medical advice
 
-BestDays is a wellbeing journal. It isn't medical advice or a crisis service. If you're struggling, contact Samaritans on 116 123 (UK) or your local emergency number.
+BestDays is a wellbeing journal. It isn't medical advice or a crisis service.
+
+If you're struggling, you can talk to Samaritans for free, any time, on 116 123 (UK).
+
+If you or someone else is in immediate danger, call 999 or your local emergency number.
 
 [Privacy policy](privacy.html) · [Home](./)

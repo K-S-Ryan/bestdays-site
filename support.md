@@ -18,7 +18,7 @@ Sleep, steps and values from Apple Health don't sync. They stay on the phone whe
 
 ### Sleep or steps aren't filling in from Apple Health
 
-In BestDays, open Settings and check that Sync sleep or Sync steps is on. Then check BestDays is allowed to read that data: open the Health app, tap your picture or initials, then under Privacy tap Apps and choose BestDays.
+In BestDays, open Settings and check that "Use sleep from Health" or "Use steps from Health" is on. Then check BestDays is allowed to read that data: open the Health app, tap your picture or initials, then under Privacy tap Apps and choose BestDays.
 
 ### I bought Premium but it isn't showing
 

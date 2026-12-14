@@ -4,7 +4,7 @@ title: Best Days Privacy Policy
 
 # Best Days Privacy Policy
 
-Last updated: 9 December 2026
+Last updated: 14 December 2026
 
 Best Days is a mood journal for iPhone. This policy explains what happens to the information you put into it. The short version: we don't collect any of it.
 
@@ -20,19 +20,29 @@ Best Days is run by Kyle Ryan, based in the United Kingdom. You can contact me a
 
 ## Where your information is stored
 
-Everything you log (moods, emotions, activities, people, ratings, notes and other entries) is stored on your iPhone.
+Everything you log (moods, emotions, activities, people, ratings, notes, photos and other entries) is stored on your iPhone. The Home Screen widget shows your recent moods from that same copy.
 
 If iCloud is turned on for Best Days in your iPhone's settings, your entries are also stored in your own private iCloud account, so they can appear on your other devices. That copy is held by Apple under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). We can't see it or reach it. To stop syncing, open Settings, tap your name, then iCloud, and turn off Best Days.
 
 Sleep (hours slept and sleep quality), steps and any values read from Apple Health are not synced to iCloud, even if you type them in yourself. They stay on the phone where they were entered or read.
 
-Backups and spreadsheet exports are files you create yourself. They go only where you choose to save or send them.
+Backups, spreadsheet exports and monthly reports (PDFs) are files you create yourself, on your iPhone. They go only where you choose to save or send them. Backups and exports don't include photos, and monthly reports don't include your notes or photos.
 
 ## Deleting your information
 
 To delete everything you've logged, open Best Days, tap the profile button at the top of the Today screen, then Settings, and tap Delete all data. This removes your entries from your iPhone and, if iCloud is on, from your iCloud too, so they also go from your other devices. It can't be undone.
 
 Deleting the app removes the copy on that iPhone, but not the copy in iCloud. To remove that too, use Delete all data first, or open Settings, tap your name, then iCloud, then Manage Account Storage, and delete Best Days' data there.
+
+## Photos
+
+You can add up to three photos to a day.
+
+- When you choose from your photo library, Apple's photo picker gives Best Days only the photos you pick. Best Days can't see the rest of your library.
+- If you take a photo in Best Days, it asks for permission to use the camera first, and only uses it to take the photo you're adding.
+- Best Days keeps a smaller copy of each photo, and removes its location and other details stored with it.
+
+Photos are stored like the rest of your entries: on your iPhone and, if iCloud is on, in your own iCloud. They're never sent to us. Removing a photo, or using Delete all data, deletes it.
 
 ## Apple Health
 
@@ -51,9 +61,9 @@ If you've chosen to share analytics with app developers in your iPhone's setting
 
 Best Days Premium is bought through the App Store. Apple handles the payment. We don't receive your name, your payment details or your Apple Account details. The app only checks with Apple whether Premium has been bought on your Apple Account.
 
-## Reminders
+## Reminders and notifications
 
-Daily reminders are scheduled on your iPhone. No information leaves your phone to send them.
+The daily reminder, the Sunday summary and the monthly report notification are all scheduled on your iPhone. No information leaves your phone to send them.
 
 ## Children
 

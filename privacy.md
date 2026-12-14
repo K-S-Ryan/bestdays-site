@@ -26,7 +26,7 @@ If iCloud is turned on for Best Days in your iPhone's settings, your entries are
 
 Sleep (hours slept and sleep quality), steps and any values read from Apple Health are not synced to iCloud, even if you type them in yourself. They stay on the phone where they were entered or read.
 
-Backups, spreadsheet exports and monthly reports (PDFs) are files you create yourself, on your iPhone. They go only where you choose to save or send them. Backups and exports don't include photos, and monthly reports don't include your notes or photos.
+Backups, spreadsheet exports and monthly reports (PDFs) are files you create yourself, on your iPhone. They go only where you choose to save or send them. Backups include your photos. Spreadsheet exports don't, and monthly reports don't include your notes or photos.
 
 ## Deleting your information
 
